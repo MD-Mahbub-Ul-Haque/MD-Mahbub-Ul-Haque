@@ -6,6 +6,7 @@ import {Publication} from "../pages/Publication/Publication";
 import { About } from "../pages/about";
 import { Portfolio } from "../pages/portfolio";
 import { ContactUs } from "../pages/contact";
+import { Projects } from "../pages/projects";
 
 
 import { Socialicons } from "../components/socialicons";
@@ -25,7 +26,8 @@ const AnimatedRoutes = withRouter(({ location }) => (
       <Routes location={location}>
         <Route exact path="/" element={<Home />} />
         <Route path="/publication" element={<Publication />} />
-        <Route path="/about" element={<About />} /> 
+        <Route path="/about" element={<About />} />
+        <Route path="/projects" element={<Projects />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="*" element={<Home />} />

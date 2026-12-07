@@ -6,38 +6,38 @@ import { meta } from "../../content_option";
 
 const journalPublications = [
   {
-    title: "Multi Terrain Drones For End-To-End Ocean Monitoring And Protection.",
+    title: "Multi-Terrain Drones For End-To-End Ocean Monitoring And Protection",
     link: "https://www.researchgate.net/publication/374974945_Multi-Terrain_Drones_For_End-To-End_Ocean_Monitoring_And_Protection",
-    description: "IAC 2023, Baku, Azerbaĳan."
+    description: "International Astronautical Congress (IAC) 2023, Baku, Azerbaijan"
   },
   {
     title: "DeepSea Cluster: Detection and Classification of Anthropogenic Ocean Noise Using Satellite Images",
     link: "https://www.researchgate.net/publication/374921739_DeepSea_Cluster_Detection_and_Classification_of_Anthropogenic_Ocean_Noise_Using_Satellite_Images",
-    description: "IAC 2023, Baku, Azerbaĳan."
+    description: "International Astronautical Congress (IAC) 2023, Baku, Azerbaijan"
   },
   {
     title: "Optimizing Autonomous Navigation of Unmanned Ground Vehicles in Challenging Terrain through Surface Analysis and AI",
     link: "https://www.researchgate.net/publication/374975082_Optimizing_Autonomous_Navigation_of_Unmanned_Ground_Vehicles_in_Challenging_Terrain_through_Surface_Analysis_and_AI",
-    description: "IAC 2023, Baku, Azerbaĳan."
+    description: "International Astronautical Congress (IAC) 2023, Baku, Azerbaijan"
   },
   {
     title: "Small Satellites System Overview Simulator: Design and Evaluation",
     link: "https://www.researchgate.net/publication/375088755_Small_Satellites_System_Overview_Simulator_Design_and_Evaluation",
-    description: "IAC 2023, Baku, Azerbaĳan."
+    description: "International Astronautical Congress (IAC) 2023, Baku, Azerbaijan"
   },
   {
-    title: "DESIGN A SOFTWARE-DEFINED RADIO PLATFORM TO SUPPORT MULTI-FREQUENCY COMMUNICATIONS AND TUNING FOR SATELLITE SYSTEMS",
+    title: "Design a Software-Defined Radio Platform to Support Multi-Frequency Communications and Tuning for Satellite Systems",
     link: "https://www.researchgate.net/publication/377299849_DESIGN_A_SOFTWARE-DEFINED_RADIO_PLATFORM_TO_SUPPORT_MULTI-FREQUENCY_COMMUNICATIONS_AND_TUNING_FOR_SATELLITE_SYSTEMS",
-    description: "IAC 2023, Baku, Azerbaĳan."
+    description: "International Astronautical Congress (IAC) 2023, Baku, Azerbaijan"
   },
   // Add more journal publications as needed
 ];
 
 const conferencePapers = [
   {
-    title: "Computer-Generated Artificial Life Model:Algorithm for Hunters Hunting Preys",
+    title: "Computer-Generated Artificial Life Model: Algorithm for Hunters Hunting Preys",
     link: "http://dspace.bracu.ac.bd:8080/xmlui/handle/10361/16438",
-    description: "Brac University, Dhaka, Bangladesh"
+    description: "BRAC University, Dhaka, Bangladesh"
   },
   // {
   //   title: "Conference Paper Title 2",

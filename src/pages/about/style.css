@@ -98,3 +98,14 @@
         transform: translateZ(0);
     }
 }
+/* Grouped skills (replaces the old percentage bars) */
+.skill_group .progress-title {
+    margin: 0 0 6px;
+}
+
+.skill_group .skill_items {
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: solid 1px rgba(128, 128, 128, 0.35);
+    opacity: 0.9;
+}

@@ -76,14 +76,15 @@ export const Home = () => {
                       <div className="ring three"></div>
                     </div>
                   </Link>
+
+                  {/* Quick links under the buttons */}
+                  <VisibleNavbar />
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Visible Navbar */}
-        <VisibleNavbar />
       </section>
     </HelmetProvider>
   );

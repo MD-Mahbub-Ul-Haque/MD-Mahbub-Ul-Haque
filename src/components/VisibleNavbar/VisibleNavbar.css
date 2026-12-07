@@ -83,3 +83,17 @@
 .navbar-link:hover {
   text-decoration: underline;
 }
+
+
+/* Quick links sit under the home buttons instead of floating over the photo */
+.visible-navbar {
+  position: static;
+  transform: none;
+  margin-top: 2rem;
+  padding: 0;
+}
+
+.navbar-link,
+.separator {
+  color: var(--text-color);
+}

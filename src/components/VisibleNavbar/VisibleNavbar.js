@@ -13,6 +13,10 @@ export const VisibleNavbar = () => {
         <li className="navbar-item">
           <Link to="/publication" className="navbar-link">Publication</Link>
         </li>
+        <li className="separator">|</li>
+        <li className="navbar-item">
+          <Link to="/projects" className="navbar-link">Projects & Awards</Link>
+        </li>
       </ul>
     </nav>
   );
